@@ -4441,3 +4441,42 @@
 2026-12-23 06:45:20,051 [INFO]   000001 平安银行 | 2026-12-22 | 收盘:11.92 | 涨跌:1.27%
 2026-12-23 06:45:20,051 [INFO] ==================================================
 2026-12-23 06:45:20,051 [INFO] 采集全部完成！
+2026-12-23 11:04:12,043 [INFO] 数据采集开始运行
+2026-12-23 11:04:12,045 [INFO] === 开始采集行情数据，共 5 只股票 ===
+2026-12-23 11:04:12,045 [INFO] 正在采集 000001 平安银行...
+2026-12-23 11:04:12,806 [ERROR]   000001 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-23 11:04:12,806 [INFO] 正在采集 600519 贵州茅台...
+2026-12-23 11:04:13,358 [ERROR]   600519 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-23 11:04:13,358 [INFO] 正在采集 000858 五粮液...
+2026-12-23 11:04:13,900 [ERROR]   000858 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-23 11:04:13,900 [INFO] 正在采集 601318 中国平安...
+2026-12-23 11:04:14,459 [ERROR]   601318 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-23 11:04:14,459 [INFO] 正在采集 300750 宁德时代...
+2026-12-23 11:04:15,016 [ERROR]   300750 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-23 11:04:15,016 [INFO] === 行情采集完成 ===
+
+2026-12-23 11:04:15,016 [INFO] === 开始采集新闻 ===
+2026-12-23 11:04:15,676 [INFO]   东方财富新闻：10 条
+2026-12-23 11:04:16,678 [INFO] === 新闻采集完成 ===
+
+2026-12-23 11:04:16,678 [INFO] === 开始采集财报 ===
+2026-12-23 11:04:16,678 [INFO] 正在采集 000001 平安银行 财报...
+2026-12-23 11:04:18,572 [ERROR]   000001 财报失败：could not convert string to float: '4302.00万'
+2026-12-23 11:04:18,572 [INFO] 正在采集 600519 贵州茅台 财报...
+2026-12-23 11:04:19,976 [ERROR]   600519 财报失败：could not convert string to float: '6.28亿'
+2026-12-23 11:04:19,976 [INFO] 正在采集 000858 五粮液 财报...
+2026-12-23 11:05:52,146 [ERROR]   000858 财报失败：('Connection broken: IncompleteRead(1636 bytes read, 2460 more expected)', IncompleteRead(1636 bytes read, 2460 more expected))
+2026-12-23 11:05:52,147 [INFO] 正在采集 601318 中国平安 财报...
+2026-12-23 11:05:53,970 [ERROR]   601318 财报失败：could not convert string to float: '636.97亿'
+2026-12-23 11:05:53,970 [INFO] 正在采集 300750 宁德时代 财报...
+2026-12-23 11:06:04,823 [ERROR]   300750 财报失败：could not convert string to float: '8.67亿'
+2026-12-23 11:06:04,823 [INFO] === 财报采集完成 ===
+
+2026-12-23 11:06:04,823 [INFO] ==================================================
+2026-12-23 11:06:04,823 [INFO]   market_data: 249 条
+2026-12-23 11:06:04,823 [INFO]   news_data: 65 条
+2026-12-23 11:06:04,823 [INFO]   financial_data: 0 条
+2026-12-23 11:06:04,824 [INFO]   600519 贵州茅台 | 2026-12-22 | 收盘:1530.0 | 涨跌:1.94%
+2026-12-23 11:06:04,824 [INFO]   000001 平安银行 | 2026-12-22 | 收盘:11.92 | 涨跌:1.27%
+2026-12-23 11:06:04,824 [INFO] ==================================================
+2026-12-23 11:06:04,824 [INFO] 采集全部完成！
