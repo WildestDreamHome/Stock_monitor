@@ -5026,3 +5026,42 @@
 2026-12-30 07:29:13,813 [INFO]   000001 平安银行 | 2026-12-22 | 收盘:11.92 | 涨跌:1.27%
 2026-12-30 07:29:13,813 [INFO] ==================================================
 2026-12-30 07:29:13,813 [INFO] 采集全部完成！
+2026-12-30 11:27:10,939 [INFO] 数据采集开始运行
+2026-12-30 11:27:10,941 [INFO] === 开始采集行情数据，共 5 只股票 ===
+2026-12-30 11:27:10,941 [INFO] 正在采集 000001 平安银行...
+2026-12-30 11:27:12,573 [ERROR]   000001 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-30 11:27:12,573 [INFO] 正在采集 600519 贵州茅台...
+2026-12-30 11:27:14,143 [ERROR]   600519 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-30 11:27:14,143 [INFO] 正在采集 000858 五粮液...
+2026-12-30 11:27:16,407 [ERROR]   000858 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-30 11:27:16,407 [INFO] 正在采集 601318 中国平安...
+2026-12-30 11:27:18,214 [ERROR]   601318 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-30 11:27:18,214 [INFO] 正在采集 300750 宁德时代...
+2026-12-30 11:27:20,401 [ERROR]   300750 失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-30 11:27:20,401 [INFO] === 行情采集完成 ===
+
+2026-12-30 11:27:20,401 [INFO] === 开始采集新闻 ===
+2026-12-30 11:27:22,032 [INFO]   东方财富新闻：10 条
+2026-12-30 11:27:23,034 [INFO] === 新闻采集完成 ===
+
+2026-12-30 11:27:23,034 [INFO] === 开始采集财报 ===
+2026-12-30 11:27:23,034 [INFO] 正在采集 000001 平安银行 财报...
+2026-12-30 11:27:24,905 [ERROR]   000001 财报失败：could not convert string to float: '4302.00万'
+2026-12-30 11:27:24,905 [INFO] 正在采集 600519 贵州茅台 财报...
+2026-12-30 11:27:26,508 [ERROR]   600519 财报失败：could not convert string to float: '6.28亿'
+2026-12-30 11:27:26,509 [INFO] 正在采集 000858 五粮液 财报...
+2026-12-30 11:27:27,889 [ERROR]   000858 财报失败：could not convert string to float: '9.15亿'
+2026-12-30 11:27:27,889 [INFO] 正在采集 601318 中国平安 财报...
+2026-12-30 11:30:36,358 [ERROR]   601318 财报失败：('Connection broken: IncompleteRead(2677 bytes read, 219 more expected)', IncompleteRead(2677 bytes read, 219 more expected))
+2026-12-30 11:30:36,359 [INFO] 正在采集 300750 宁德时代 财报...
+2026-12-30 11:30:37,826 [ERROR]   300750 财报失败：could not convert string to float: '8.67亿'
+2026-12-30 11:30:37,826 [INFO] === 财报采集完成 ===
+
+2026-12-30 11:30:37,826 [INFO] ==================================================
+2026-12-30 11:30:37,826 [INFO]   market_data: 249 条
+2026-12-30 11:30:37,826 [INFO]   news_data: 75 条
+2026-12-30 11:30:37,826 [INFO]   financial_data: 0 条
+2026-12-30 11:30:37,826 [INFO]   600519 贵州茅台 | 2026-12-22 | 收盘:1530.0 | 涨跌:1.94%
+2026-12-30 11:30:37,826 [INFO]   000001 平安银行 | 2026-12-22 | 收盘:11.92 | 涨跌:1.27%
+2026-12-30 11:30:37,826 [INFO] ==================================================
+2026-12-30 11:30:37,827 [INFO] 采集全部完成！
